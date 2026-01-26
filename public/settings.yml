@@ -1,0 +1,61 @@
+theme:
+  mode: "auto"  # auto, light, dark
+  colors:
+    primary: "#3b82f6"       # Blue-500
+    secondary: "#8b5cf6"     # Violet-500
+    accent: "#10b981"        # Emerald-500
+    background:
+      light: "#ffffff"
+      dark: "#0f172a"        # Slate-900
+    text:
+      light: "#1e293b"       # Slate-800
+      dark: "#f1f5f9"        # Slate-100
+  fonts:
+    heading: "Inter, system-ui, sans-serif"
+    body: "Inter, system-ui, sans-serif"
+
+layout:
+  maxWidth: "1280px"
+  navigation:
+    style: "fixed"           # fixed or sticky
+    position: "top"          # top or side
+  sections:
+    - id: "hero"
+      enabled: true
+      order: 1
+      title: "Home"
+    - id: "about"
+      enabled: true
+      order: 2
+      title: "About"
+    - id: "skills"
+      enabled: true
+      order: 3
+      title: "Skills"
+    - id: "projects"
+      enabled: true
+      order: 4
+      title: "Projects"
+    - id: "experience"
+      enabled: true
+      order: 5
+      title: "Experience"
+    - id: "blog"
+      enabled: true
+      order: 6
+      title: "Blog"
+    - id: "contact"
+      enabled: true
+      order: 7
+      title: "Contact"
+
+animations:
+  enabled: true
+  speed: "normal"            # slow, normal, fast
+  type: "fade"               # fade, slide, none
+
+features:
+  darkMode: true
+  contactForm: true
+  blog: true
+  downloadResume: true
