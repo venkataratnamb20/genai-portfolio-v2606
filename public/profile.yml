@@ -5,8 +5,8 @@ personal:
   email: "your.email@example.com"
   phone: "+1 (234) 567-8900"
   location: "San Francisco, CA"
-  avatar: "/assets/images/profile.webp"
-  resumeUrl: "/assets/resume.pdf"
+  avatar: "/assets/images/placeholder-profile.svg"
+  resumeUrl: "/assets/resume-placeholder.pdf"
 
 social:
   - name: "GitHub"
@@ -63,28 +63,28 @@ skills:
 projects:
   - title: "E-Commerce Platform"
     description: "A full-stack e-commerce solution with real-time inventory management, secure payment processing, and admin dashboard. Built with React, Node.js, and MongoDB."
-    image: "/assets/images/project1.jpg"
+    image: "/assets/images/placeholder-project1.svg"
     technologies: ["React", "Node.js", "MongoDB", "Stripe", "Tailwind CSS"]
     githubUrl: "https://github.com/yourusername/ecommerce"
     liveUrl: "https://ecommerce-demo.com"
     featured: true
   - title: "Task Management App"
     description: "Collaborative task management application with real-time updates, team workspaces, and Kanban boards. Features drag-and-drop functionality and deadline tracking."
-    image: "/assets/images/project2.jpg"
+    image: "/assets/images/placeholder-project2.svg"
     technologies: ["React", "Firebase", "Material-UI", "Redux"]
     githubUrl: "https://github.com/yourusername/taskmanager"
     liveUrl: "https://taskmanager-demo.com"
     featured: true
   - title: "Weather Dashboard"
     description: "Interactive weather dashboard that displays current conditions and 7-day forecasts with beautiful visualizations. Integrates with OpenWeather API."
-    image: "/assets/images/project3.jpg"
+    image: "/assets/images/placeholder-project3.svg"
     technologies: ["Vue.js", "Chart.js", "OpenWeather API", "Sass"]
     githubUrl: "https://github.com/yourusername/weather"
     liveUrl: "https://weather-demo.com"
     featured: false
   - title: "Portfolio CMS"
     description: "A headless CMS built specifically for portfolio websites. Allows content management through YAML files with live preview and version control."
-    image: "/assets/images/project4.jpg"
+    image: "/assets/images/placeholder-project4.svg"
     technologies: ["React", "Vite", "js-yaml", "Tailwind CSS"]
     githubUrl: "https://github.com/yourusername/portfolio-cms"
     liveUrl: "https://portfolio-cms-demo.com"

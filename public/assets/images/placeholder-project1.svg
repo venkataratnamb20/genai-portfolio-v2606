@@ -1,0 +1,17 @@
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="proj1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2563eb;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#proj1)"/>
+  <rect x="50" y="50" width="500" height="250" rx="10" fill="white" opacity="0.2"/>
+  <rect x="70" y="70" width="150" height="80" rx="5" fill="white" opacity="0.3"/>
+  <rect x="240" y="70" width="150" height="80" rx="5" fill="white" opacity="0.3"/>
+  <rect x="410" y="70" width="120" height="80" rx="5" fill="white" opacity="0.3"/>
+  <rect x="70" y="170" width="460" height="15" rx="3" fill="white" opacity="0.3"/>
+  <rect x="70" y="200" width="380" height="15" rx="3" fill="white" opacity="0.3"/>
+  <rect x="70" y="230" width="420" height="15" rx="3" fill="white" opacity="0.3"/>
+  <text x="300" y="360" font-family="Arial, sans-serif" font-size="24" fill="white" text-anchor="middle" font-weight="bold">E-Commerce Platform</text>
+</svg>
